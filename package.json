@@ -15,7 +15,7 @@
         "three": "0.186.1"
     },
     "devDependencies": {
-        "@neyu703/react-lib": "github:Neyu703/React-Lib#v0.10.1",
+        "@neyu703/react-lib": "github:Neyu703/React-Lib#d526d9928257e058541a4618d487200f988a3e9e",
         "@types/react": "19.3.0",
         "@types/react-dom": "19.3.0",
         "@types/three": "0.186.0",
